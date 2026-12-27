@@ -14,7 +14,7 @@ Saya bantu pemula Indonesia biar nggak takut ngoding. Belajar santai, tapi konsi
 - Update proyek tiap minggu
 
 ### 📫 Kontak
-- GitHub Org: [@Belajarnet](https://github.com/Belajarnet)
+- GitHub Org: [@Belajarnet](https://yk93-droid.github.io/tutorial-pemula/)
 - Website: https://yk93-droid.github.io/tutorial-pemula/
 
 > Komitmen & Confident. Belajar dari nol sampai bisa.
