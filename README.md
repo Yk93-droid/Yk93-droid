@@ -5,7 +5,7 @@ Founder **@Belajarnet** — Belajar Coding & Teknologi dari Nol.
 Saya bantu pemula Indonesia biar nggak takut ngoding. Belajar santai, tapi konsisten.
 
 ### 🌱 Yang Lagi Saya Bangun
-- 🌐 Website: [belajarnet](https://yk93-droid.github.io/belajarnet)
+- 🌐 Website: https://yk93-droid.github.io/tutorial-pemula/
 - 📚 Tutorial pemula: Coding, Jaringan & Teknologi
 - 🛠️ Tools gratis & proyek mini
 
